@@ -14,5 +14,5 @@ terraform {
 
 provider "azurerm" {
   features {}
-  use_oidc = true   # client, tenant, subscription come from ARM_* env vars
+  use_oidc = true # client, tenant, subscription come from ARM_* env vars
 }
