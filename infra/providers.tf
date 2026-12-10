@@ -4,7 +4,7 @@ terraform {
   }
   backend "azurerm" {
     resource_group_name  = "rg-tfstate-syed"
-    storage_account_name = "sttfstatesyed12345"
+    storage_account_name = "sttfstatesyed30019"
     container_name       = "tfstate"
     key                  = "day2ops.tfstate"
     use_oidc             = true
