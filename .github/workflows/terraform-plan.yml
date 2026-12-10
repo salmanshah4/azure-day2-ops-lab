@@ -13,6 +13,7 @@ env:
   ARM_SUBSCRIPTION_ID: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
   ARM_USE_OIDC: true
   TF_VAR_admin_password: ${{ secrets.TF_VAR_ADMIN_PASSWORD }}
+  TF_VAR_my_ip: ${{ secrets.TF_VAR_MY_IP }}
 jobs:
   plan:
     runs-on: ubuntu-latest

@@ -1,0 +1,19 @@
+variable "admin_username" {
+  type    = string
+  default = "labadmin"
+}
+
+variable "admin_password" {
+  type      = string
+  sensitive = true
+}
+
+variable "my_ip" {
+  type        = string
+  description = "Your public IPv4 in CIDR form, e.g. 203.0.113.10/32"
+}
+
+variable "vm_size" {
+  type    = string
+  default = "Standard_B2s"
+}
